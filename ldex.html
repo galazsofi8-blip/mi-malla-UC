@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi malla universitaria UC 2026</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #fff9f5;
+      font-family: Arial, sans-serif;
+    }
+
+    .portada {
+      width: 100%;
+      max-width: 1536px;
+      margin: 0 auto;
+      position: relative;
+      line-height: 0;
+    }
+
+    .portada img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .boton-portada {
+      position: absolute;
+      left: 38.5%;
+      top: 74%;
+      width: 28%;
+      height: 12%;
+      border: none;
+      border-radius: 50px;
+      background: transparent;
+      cursor: pointer;
+    }
+
+    .boton-portada:focus-visible {
+      outline: 3px solid #79509b;
+    }
+
+    #malla {
+      display: none;
+      min-height: 100vh;
+      padding: 35px 20px;
+      text-align: center;
+      color: #79509b;
+    }
+
+    #malla h1 {
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- PORTADA ORIGINAL -->
+  <section class="portada" id="inicio">
+
+    <img
+      src="file_00000001438820e934aedcbf0b08811a.png"
+      alt="Mi malla universitaria, Pedagogía General Básica UC, generación 2026"
+    >
+
+    <!-- Botón invisible sobre el botón de la imagen -->
+    <button
+      class="boton-portada"
+      aria-label="Entrar a mi malla"
+      onclick="entrar()">
+    </button>
+
+  </section>
+
+  <!-- PANTALLA PRINCIPAL -->
+  <main id="malla">
+    <h1>¡Bienvenida a tu malla universitaria! ♡</h1>
+    <p>Pedagogía General Básica · UC 2026</p>
+  </main>
+
+  <script>
+    function entrar() {
+      document.getElementById("inicio").style.display = "none";
+      document.getElementById("malla").style.display = "block";
+      window.scrollTo(0, 0);
+    }
+  </script>
+
+</body>
+</html>
